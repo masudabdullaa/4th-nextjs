@@ -1,7 +1,10 @@
+
 import Link from "next/link";
 
 const CommentsPage = async () => {
-    const res = await fetch("https://jsonplaceholder.typicode.com/comments");
+    const res = await fetch("https://jsonplaceholder.typicode.com/comments", {
+    cache: "force-cache"
+});
     const comments = await res.json();
     // console.log(comments);
 
